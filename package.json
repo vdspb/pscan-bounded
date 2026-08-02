@@ -1,0 +1,14 @@
+{
+  "name": "pscan-bounded",
+  "version": "0.1.0",
+  "description": "Bounded TCP port scanner with a concurrency cap",
+  "author": "Moritz Bauer",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "pscan": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/scan.test.ts"
+  }
+}
